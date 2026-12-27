@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files
+*.duckdb
+*.wal
+
+# Raw and processed data - do not publish customer-level data
+data/raw/*
+data/processed/*
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system and temporary files
+.DS_Store
+Thumbs.db
+~$*
